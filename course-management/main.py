@@ -1,1 +1,1 @@
-print('Main branch v2')
+print('Course Management System - Resolved')
